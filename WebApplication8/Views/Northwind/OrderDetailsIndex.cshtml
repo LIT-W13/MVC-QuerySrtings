@@ -1,0 +1,33 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>OrderDetailsIndex</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="container">
+        <div class="row mt-5">
+            <div class="col-md-6 offset-md-3"></div>
+            <ul class="list-group">
+                @for (int i = 1996; i <= 1998; i++)
+                {
+                    <li class="list-group-item">
+                        <a href="/northwind/orderdetails?year=@i" class="btn btn-dark">@i</a>
+                    </li>
+                }
+            </ul>
+                
+        </div>
+    </div>
+    
+
+    </div>
+</body>
+</html>
